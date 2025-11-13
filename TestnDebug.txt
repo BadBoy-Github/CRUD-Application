@@ -1,0 +1,6 @@
+
+1. Fooped entire function to ask multiple times
+2. Fixed error on saving tasks to the array. Perviously i had created a new array on loopedMenu method which creates a new array everytime I continues. I fixed it by passing the result array to the loopedMenu itself.
+3. Fixed task deleting method to delete specified inxed
+4. Added a message to confirm the correct execution of every method
+5. Added conditions to every method to rectify blank spaces ad null values to store in the array.
